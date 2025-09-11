@@ -12,3 +12,10 @@ int findMax(int num1, int num2, int num3)
         max = num3;
     return max;
 }
+
+int main()
+{
+    int a,b,c;
+    cin>>a>>b>>c;
+    cout<<findMax(a,b,c);
+}
