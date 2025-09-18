@@ -1,0 +1,202 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Page-1" id="4blm1wXzbs5b0eu7N2ys">
+    <mxGraphModel dx="1823" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-1" value="" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="790" y="490" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="805" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-3" value="" style="endArrow=none;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=3;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="730" y="590" as="sourcePoint" />
+            <mxPoint x="890" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-5" target="VrnOdAp8ABxez1w_Dq8b-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-5" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Nhap ma so sach/tap chi&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="560" y="700" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-6" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="VrnOdAp8ABxez1w_Dq8b-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="590" as="sourcePoint" />
+            <mxPoint x="860" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-7" value="" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="800" y="630" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-8" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="VrnOdAp8ABxez1w_Dq8b-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="590" as="sourcePoint" />
+            <mxPoint x="675" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-9" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Chon loai tim kiem&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="800" y="700" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-7" target="VrnOdAp8ABxez1w_Dq8b-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-11" value="" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="565" y="840" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-13" target="VrnOdAp8ABxez1w_Dq8b-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-13" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Trinh bay thong tin muon/tra&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="970" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-11" target="VrnOdAp8ABxez1w_Dq8b-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-16" target="VrnOdAp8ABxez1w_Dq8b-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-16" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Nhap thong tin can truy van&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="785" y="880" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-9" target="VrnOdAp8ABxez1w_Dq8b-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-18" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Liet ke danh sach ket qua&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="785" y="970" width="110" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-20" target="VrnOdAp8ABxez1w_Dq8b-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-20" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Chon 1 thanh phan&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="797.5" y="1100" width="85" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-18" target="VrnOdAp8ABxez1w_Dq8b-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-23" target="VrnOdAp8ABxez1w_Dq8b-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-23" value="" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1220" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-24" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;[Xem lich su muon tra]&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="1200" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-26" target="VrnOdAp8ABxez1w_Dq8b-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-26" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Trinh bay thong tin sach&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="795" y="1330" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-23" target="VrnOdAp8ABxez1w_Dq8b-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-28" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;[else]&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="1280" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-31" target="VrnOdAp8ABxez1w_Dq8b-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-31" target="VrnOdAp8ABxez1w_Dq8b-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="1480" />
+              <mxPoint x="930" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-31" value="" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="800" y="1460" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-32" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;[Tim kiem lan nua]&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="840" y="1500" width="135" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-33" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="590" y="1465" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-34" value="" style="endArrow=none;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=3;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-35">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1030" y="480" as="sourcePoint" />
+            <mxPoint x="1030" y="1490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-35" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Doc gia&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="410" width="540" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-36" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;NV Tiep tan&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="410" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-37" value="" style="endArrow=none;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=3;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-36">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="1570" y="480" as="sourcePoint" />
+            <mxPoint x="1310" y="1490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-38" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Xem them chi tiet trong AD cua &quot;NV tiep tan&lt;/font&gt;" style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=11;verticalAlign=top;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1082" y="530" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-40" target="VrnOdAp8ABxez1w_Dq8b-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-40" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Dang ky thanh vien&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1122" y="700" width="80" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-41" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.11;entryY=0.11;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="VrnOdAp8ABxez1w_Dq8b-40">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="800" y="590" as="sourcePoint" />
+            <mxPoint x="850" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-42" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-40" target="VrnOdAp8ABxez1w_Dq8b-38">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1102" y="650" as="sourcePoint" />
+            <mxPoint x="1152" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-43" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="1147" y="830" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-44" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Thanh vien&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="410" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-45" value="" style="endArrow=none;startArrow=none;endFill=0;startFill=0;endSize=8;html=1;verticalAlign=bottom;labelBackgroundColor=none;strokeWidth=3;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-44">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="2010" y="480" as="sourcePoint" />
+            <mxPoint x="1550" y="1460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-46" value="&lt;font face=&quot;Helvetica&quot; style=&quot;font-size: 14px;&quot;&gt;Xu ly muon sach&lt;/font&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1387.5" y="1215" width="85" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-47" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Xem them chi tiet trong AD cua &quot;Thanh vien&quot;&lt;/font&gt;" style="shape=note2;boundedLbl=1;whiteSpace=wrap;html=1;size=11;verticalAlign=top;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1350" y="1065" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-48" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;dashPattern=8 8;strokeWidth=2;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-46" target="VrnOdAp8ABxez1w_Dq8b-47">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1040" y="705" as="sourcePoint" />
+            <mxPoint x="1040" y="595" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-23" target="VrnOdAp8ABxez1w_Dq8b-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-50" value="" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" vertex="1" parent="1">
+          <mxGeometry x="1415" y="1360" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="VrnOdAp8ABxez1w_Dq8b-46" target="VrnOdAp8ABxez1w_Dq8b-50">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1430" y="1280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VrnOdAp8ABxez1w_Dq8b-52" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;[Muon sach]&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="1247" width="100" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
